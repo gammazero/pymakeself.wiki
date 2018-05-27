@@ -1,4 +1,4 @@
-Welcome to the pymakeself wiki!
+# How pymakeself Works
 
 Here is how pymakeself creates its self-extracting archive:
 
@@ -35,7 +35,7 @@ The package_name directory is then archived into a tar file:
         |         file1      |      |
         |         file2      |      |
         |         ...        |      | <archive>
-        +--------------------+      |
+        +--------------------+      | [optionally encrypt]
                                     |
         package_name.tar.gz <-------+
 ```
